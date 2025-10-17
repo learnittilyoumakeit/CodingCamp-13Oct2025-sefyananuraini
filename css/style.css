@@ -1,0 +1,228 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e2a3a 0%, #0f1419 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: rgba(42, 52, 68, 0.9);
+    border-radius: 20px;
+    padding: 40px;
+    width: 100%;
+    max-width: 900px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 2.5em;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Section 1: Input Area */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.task-input {
+    flex: 2;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: rgba(30, 42, 58, 0.8);
+    color: #ffffff;
+    font-size: 16px;
+}
+
+.task-input::placeholder {
+    color: #8899aa;
+}
+
+.date-input {
+    flex: 1;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    background: rgba(30, 42, 58, 0.8);
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.date-input::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
+
+.add-btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.add-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* Section 2: Action Buttons */
+.action-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.filter-btn, .delete-all-btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.filter-btn {
+    background: rgba(30, 42, 58, 0.8);
+    color: #ffffff;
+}
+
+.filter-btn:hover {
+    background: rgba(50, 62, 78, 0.9);
+}
+
+.filter-btn.active {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.delete-all-btn {
+    background: rgba(220, 53, 69, 0.8);
+    color: white;
+}
+
+.delete-all-btn:hover {
+    background: rgba(220, 53, 69, 1);
+}
+
+/* Section 3: Table */
+.table-section {
+    background: rgba(30, 42, 58, 0.6);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background: rgba(20, 32, 48, 0.8);
+}
+
+th {
+    padding: 15px;
+    text-align: left;
+    color: #ffffff;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+tbody tr {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background 0.2s;
+}
+
+tbody tr:hover {
+    background: rgba(50, 62, 78, 0.4);
+}
+
+td {
+    padding: 15px;
+    color: #d0d8e0;
+}
+
+.status {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    display: inline-block;
+}
+
+.status.pending {
+    background: rgba(255, 193, 7, 0.2);
+    color: #ffc107;
+}
+
+.status.completed {
+    background: rgba(40, 167, 69, 0.2);
+    color: #28a745;
+}
+
+.action-btns {
+    display: flex;
+    gap: 8px;
+}
+
+.complete-btn, .delete-btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.complete-btn {
+    background: rgba(40, 167, 69, 0.8);
+    color: white;
+}
+
+.complete-btn:hover {
+    background: rgba(40, 167, 69, 1);
+}
+
+.delete-btn {
+    background: rgba(220, 53, 69, 0.8);
+    color: white;
+}
+
+.delete-btn:hover {
+    background: rgba(220, 53, 69, 1);
+}
+
+.no-tasks {
+    text-align: center;
+    padding: 40px;
+    color: #8899aa;
+    font-style: italic;
+}
+
+.task-text {
+    max-width: 300px;
+    word-wrap: break-word;
+}
